@@ -51,3 +51,18 @@ implementation focus. See the status table in
 ## License
 
 See [LICENSE](LICENSE).
+
+
+## Grid9 plan00 delivery
+
+The original status above records the planning baseline. The product owner has accepted plan00. See the planning index for current status.
+
+Two players share a device. X opens. Select an empty cell to place a mark and use **New game** to reset. Run **node preview.mjs** and open the printed loopback address. Run **node --test** for the rules suite. The browser app uses static files with no build step.
+
+### Implementation and evaluation
+
+Composer 2.5 (Fast) performed the original planning, as recorded above. OpenAI Codex implemented Grid9. The editor identified GPT-6.2 Sol with High reasoning during the Canvas redesign. Exact model and reasoning settings for the other implementation sessions and the independent auditor are unavailable.
+
+The implementation used the supplied planning documents and product-owner decisions. The owner evaluated successive visual prototypes and rejected the first notebook redesign before approving the Canvas approach. The owner reported 14 passing automated rules tests, 20 passing manual acceptance checks, and an independent source audit, and formally accepted plan00. The clone also passed all 14 automated rules tests.
+
+According to the project owner, access to the original named repository occurred after implementation and acceptance testing. Integration with the named fork began after that acceptance.
