@@ -66,3 +66,23 @@ Composer 2.5 (Fast) performed the original planning, as recorded above. OpenAI C
 The implementation used the supplied planning documents and product-owner decisions. The owner evaluated successive visual prototypes and rejected the first notebook redesign before approving the Canvas approach. The owner reported 14 passing automated rules tests, 20 passing manual acceptance checks, and an independent source audit, and formally accepted plan00. The clone also passed all 14 automated rules tests.
 
 According to the project owner, access to the original named repository occurred after implementation and acceptance testing. Integration with the named fork began after that acceptance.
+
+
+### Production acceptance
+
+Play Grid9 on [GitHub Pages](https://ijon-santos.github.io/tictactoe/).
+
+The product owner approved the published application after all 12 production acceptance checks passed:
+
+- [x] Complete interface rendering.
+- [x] Animated blue X marks.
+- [x] Animated red O marks.
+- [x] Hand and pen animations.
+- [x] Occupied-cell rejection.
+- [x] Win detection.
+- [x] Winning-line rendering.
+- [x] Post-win move rejection.
+- [x] Draw detection.
+- [x] New game functionality.
+- [x] Successful operation on a physical Samsung Galaxy S24.
+- [x] No browser console errors observed.
