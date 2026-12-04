@@ -31,15 +31,15 @@ plan01 UI is optional.
 
 ## Status
 
-Exactly one implementation plan should be **active** at a time.
+At most one implementation plan may be **active** at a time.
 
 | Plan | Name | Status | Depends on |
 | ---- | ---- | ------ | ---------- |
 | Requirements | Platform and rules | done | — |
-| [plan00.md](plan00.md) | Two player (local) | **active** | requirements |
+| [plan00.md](plan00.md) | Two player (local) | **done** | requirements |
 | [plan01.md](plan01.md) | vs computer | postponed | plan00 |
 | [plan02.md](plan02.md) | WebRTC multiplayer | postponed | plan00 |
 
-When a plan ships, mark it **done**, set the next plan to **active**, and leave
-later plans **postponed** until their dependencies are done. Cancelled work
-should be marked **canceled** with a short note in this table.
+Mark a plan **done** after explicit product-owner acceptance.
+Activating or implementing any subsequent phase requires explicit product-owner authorization.
+Cancelled work should be marked **canceled** with a short note in this table.

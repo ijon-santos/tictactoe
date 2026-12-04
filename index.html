@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Grid9</title>
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="app.mjs"></script>
+</head>
+<body>
+  <canvas id="desk" aria-hidden="true"></canvas>
+  <main id="sheet">
+    <canvas id="paper" aria-hidden="true"></canvas>
+    <h1>
+      <span class="plain-text">Grid9</span>
+      <svg class="lettering" id="title-ink" aria-hidden="true"></svg>
+    </h1>
+    <p id="status">
+      <span id="announcement" class="plain-text" role="status" aria-atomic="true">X to move</span>
+      <svg class="lettering" id="status-ink" aria-hidden="true"></svg>
+    </p>
+    <div class="board-frame">
+      <svg class="grid-ink" viewBox="0 0 300 300" aria-hidden="true">
+        <path d="M98.6 3 C100.5 65 99.3 84 99.6 125 C99.2 186 100.9 229 98.2 295"/>
+        <path d="M201.1 5 C199.4 44 201.8 119 200.6 152 C199 203 200.4 251 199.1 293"/>
+        <path d="M4 99.8 C71 97 97 100.2 148 100 C191 101.3 243 98.6 294 101"/>
+        <path d="M5 201.1 C41 203.2 82 202 112 200.8 C186 199.2 224 202.1 293 199.9"/>
+      </svg>
+      <div id="board" role="group" aria-label="Board"></div>
+      <svg id="result-ink" viewBox="0 0 300 300" aria-hidden="true"></svg>
+      <svg id="hand-overlay" viewBox="0 0 300 300" aria-hidden="true">
+        <g id="drawing-hand" visibility="hidden">
+          <use href="./hands.svg#x-hand" width="190" height="146"/>
+          <use href="./hands.svg#o-hand" width="190" height="146"/>
+        </g>
+      </svg>
+    </div>
+    <button id="restart" type="button">
+      <span class="plain-text">New game</span>
+      <svg class="lettering" id="reset-ink" aria-hidden="true"></svg>
+    </button>
+  </main>
+</body>
+</html>
