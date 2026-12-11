@@ -34,15 +34,21 @@ Start here: [docs/planning/index.md](docs/planning/index.md)
 | Document | Role |
 | -------- | ---- |
 | [requirements.md](docs/planning/requirements.md) | Platform, rules, UX, constraints |
-| [plan00.md](docs/planning/plan00.md) | Two players, same machine (**active**) |
-| [plan01.md](docs/planning/plan01.md) | Human vs computer |
+| [plan00.md](docs/planning/plan00.md) | Two players, same machine (**done**) |
+| [plan01.md](docs/planning/plan01.md) | Human vs computer (**active**) |
 | [plan02.md](docs/planning/plan02.md) | Two players over the network |
 
 ## Status
 
-Planning scaffolding is in place; **plan00** (local two-player) is the current
-implementation focus. See the status table in
-[docs/planning/index.md](docs/planning/index.md) for the source of truth.
+**plan01** adds the computer opponent and uses a simple grid with text marks,
+a turn and result indicator, and a highlight for the winning line. The default
+mode is still local two-player.
+
+Run `node preview.mjs` and open the printed loopback address. Select **Human vs
+Computer** to play as X against O on Easy, Medium, or Hard. Changing mode or
+difficulty starts a new game. Run `node --test` for the rules and strategy tests.
+
+See the status table in [docs/planning/index.md](docs/planning/index.md).
 
 ## Agents Used
 
@@ -55,7 +61,7 @@ See [LICENSE](LICENSE).
 
 ## Grid9 plan00 delivery
 
-The original status above records the planning baseline. The product owner has accepted plan00. See the planning index for current status.
+The product owner accepted plan00. The records below describe that release.
 
 Two players share a device. X opens. Select an empty cell to place a mark and use **New game** to reset. Run **node preview.mjs** and open the printed loopback address. Run **node --test** for the rules suite. The browser app uses static files with no build step.
 
@@ -68,7 +74,7 @@ The implementation used the supplied planning documents and product-owner decisi
 According to the project owner, access to the original named repository occurred after implementation and acceptance testing. Integration with the named fork began after that acceptance.
 
 
-### Production acceptance
+### Plan00 production acceptance
 
 Play Grid9 on [GitHub Pages](https://ijon-santos.github.io/tictactoe/).
 

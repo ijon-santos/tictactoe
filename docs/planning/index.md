@@ -37,7 +37,7 @@ At most one implementation plan may be **active** at a time.
 | ---- | ---- | ------ | ---------- |
 | Requirements | Platform and rules | done | — |
 | [plan00.md](plan00.md) | Two player (local) | **done** | requirements |
-| [plan01.md](plan01.md) | vs computer | postponed | plan00 |
+| [plan01.md](plan01.md) | vs computer | **active** | plan00 |
 | [plan02.md](plan02.md) | WebRTC multiplayer | postponed | plan00 |
 
 Mark a plan **done** after explicit product-owner acceptance.
